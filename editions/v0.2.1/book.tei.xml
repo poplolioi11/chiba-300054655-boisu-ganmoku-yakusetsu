@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《勃乙斯眼目譯說》（日本寫本，千葉大學附屬圖書館亥鼻分館，國書 300054655） / Boisu ganmoku yakusetsu — A Japanese Manuscript on the Eye in the Dutch Studies Tradition</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300054655-boisu-ganmoku-yakusetsu/releases/tag/v0.2.1</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「勃乙斯／（眼目訳説）」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300054655">60641</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗為暫讀，□ 為未辨。逐欄本以〔 〕標小字及旁訓。閱讀本略去一般假名小訓，保留正文假名、重文、合文（ヿ、𪜈）、句讀、整欄小註和雙行夾註。保留的小註用圓括號，｜隔開左右小行。 Each ab represents one transcription unit. Captions 014R03–016R03 are horizontal. Units 016L03 and 016L04 share a column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>勃乙斯眼目譯說</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/2"/>
+<ab xml:id="c003L01" type="label" n="L01">勃乙斯第八巻眼目譯説</ab>
+<ab xml:id="c003L02" type="label" n="L02">惡〻孤</ab>
+<ab xml:id="c003L03" type="column" n="L03">惡<hi rend="small">ヲ</hi>〻<hi rend="small">ー</hi>孤<hi rend="small">シ</hi><hi rend="small">眼目｜ノ義</hi>ハ人体ノ要具ニ〆其質液ト皮膜トヲ以テ成</ab>
+<ab xml:id="c003L04" type="column" n="L04">ル則チ其外面ヲ包ム物ハ</ab>
+<ab xml:id="c003L05" type="column" n="L05">第一、　白眼ト云コレ白色ノ薄膜ニ〆周ク眼珠ヲ包ムニ</ab>
+<ab xml:id="c003L06" type="column" n="L06">アラス此ノ下</ab>
+<ab xml:id="c003L07" type="column" n="L07">第二　一種ノ皮アリテ周ク眼珠ヲ包ム此皮ハ厚クシテ</ab>
+<ab xml:id="c003L08" type="column" n="L08">堅ク其前面ノ處透徹シテ角ヲ延ヘタル物ノ如シ故ニ此</ab>
+<ab xml:id="c003L09" type="column" n="L09">ヲ角膜ト名ク又其後面モ厚クシテ堅ケレ𪜈透徹セサル</ab>
+<ab xml:id="c003L10" type="column" n="L10">ニ因テ此後面ノ處ヲ剛膜ト名ク此皮ノ下ニ</ab>
+<ab xml:id="c003L11" type="column" n="L11">第三　一種右ニ云フモノヨリ甚タ薄キ皮アリ此前面ノ</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">處ヲ蒲萄様膜ト名ク此前面ノ中央ニ圓ク黒色ノ孔アリ</ab>
+<ab xml:id="c004R02" type="column" n="R02">コレヲ瞳孔ト名ク此穴ノ周圍ニ圓圍アリ名テ乳ト云フ</ab>
+<ab xml:id="c004R03" type="column" n="R03">此ハ人ニ因テ或ハ黒色ナルアリ或ハ紫黒色ナルアリ或</ab>
+<ab xml:id="c004R04" type="column" n="R04">ハ青黒色ナルアリ此皮ノ後面ノ其下ニハ</ab>
+<ab xml:id="c004R05" type="column" n="R05">第四　柔軟ニ〆白色ナル薄キ羅紋様ノ皮アリ但シ此皮</ab>
+<ab xml:id="c004R06" type="column" n="R06">ハ眼珠ノ後面ノミニ在リ眼ニ向フ物皆此皮ニ反倒シテ</ab>
+<ab xml:id="c004R07" type="column" n="R07">映ス恰シト寫真鏡ヲ以テ視ルカ如シ</ab>
+<ab xml:id="c004R08" type="column" n="R08">第五　右ノ外尚一種ノ皮アリテ水晶液ヲ包ムコレヲ水</ab>
+<ab xml:id="c004R09" type="column" n="R09">晶液膜ト云</ab>
+<ab xml:id="c004R10" type="column" n="R10">第六又一種硝子液ヲ包ム膜アリコレヲ硝子液膜ト云</ab>
+<ab xml:id="c004R11" type="column" n="R11">眼珠ヲ包ミ成ス皮膜ノ類右ノ如シ或人ノ法ニハ其種類</ab>
+<ab xml:id="c004L01" type="column" n="L01">ヲ分ツヿ尚多シ</ab>
+<ab xml:id="c004L02" type="column" n="L02">眼液ニ三種アリ各<unclear>異</unclear>裏ス則チ其外部ニ在ルヲ水様液ト</ab>
+<ab xml:id="c004L03" type="column" n="L03">云ヒ其次キヲ水晶液ト云ヒテ形チ球<hi rend="small">リン</hi><unclear>闕</unclear><hi rend="small">ス</hi>ニシ両面凸圓ノ</ab>
+<ab xml:id="c004L04" type="column" n="L04">眼鏡ノ如シ其次キヲ硝子液ト云</ab>
+<ab xml:id="c004L05" type="column" n="L05">眼目ハ一箇ノ奇機ニ〆造化ノ妙工ナリ又禽獣ノ眼目ノ</ab>
+<ab xml:id="c004L06" type="column" n="L06">如キハ其形状及質徳ヲ異ニス</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/4"/>
+<ab xml:id="c005L01" type="label" n="L01">窮理問答巻之三第十五章</ab>
+<ab xml:id="c005L02" type="label" n="L02">眼目内景及視物論</ab>
+<ab xml:id="c005L03" type="column" n="L03">爰ニ造化ノ無量ノ妙工ヲ以テ成ス所ノ眼珠及眼ニ萬物</ab>
+<ab xml:id="c005L04" type="column" n="L04">ヲ視ルノ理ヲ示サン假令後ノ第一圖ハ眼目ノ内景ヲ圖</ab>
+<ab xml:id="c005L05" type="column" n="L05">ス角元氐房心ハ眼珠ノ外衣ニ〆三重アリ第一重ヲ角膜</ab>
+<ab xml:id="c005L06" type="column" n="L06">ト云ヒ第二重葡萄膜ト云ヒ第三重ヲ羅紋膜ト云</ab>
+<ab xml:id="c005L07" type="column" n="L07">角元心ハ瞳子ノ前ヘニ贅着スル球<unclear>闕</unclear>凸圓ニメ透徹スル</ab>
+<ab xml:id="c005L08" type="column" n="L08">角膜ナリ</ab>
+<ab xml:id="c005L09" type="column" n="L09">尾元箕心ハ脈様衣ヲ以テ成ル葡萄膜ナリ　此前面黒色</ab>
+<ab xml:id="c005L10" type="column" n="L10">ヲナス所ヲ虹ト名クコノ中ニ圓穴アリテ気光コレヨリ</ab>
+<ab xml:id="c005L11" type="column" n="L11">射映ス此所ヲ名テ瞳子ト云瞳子ハ即チ虹中ノ穴ナリ氐</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">房ハ視神経ナリ見ルモノ皆コレヨリ意ニ送リ通ス此視</ab>
+<ab xml:id="c006R02" type="column" n="R02">神経ノ細絡眼中脈様衣ノ上斗牛女ノ邊ニ散漫シテ自力</ab>
+<ab xml:id="c006R03" type="column" n="R03">ラ薄膜トナル此膜ヲ名テ羅紋膜ト云此膜上ニ諸景透映</ab>
+<ab xml:id="c006R04" type="column" n="R04">スル事殆ト寫真鏡ニ物ノ映スルカ如シ又此内ニ諸液ア</ab>
+<ab xml:id="c006R05" type="column" n="R05">リテ凸圓ノ硝子ノ代ヲナス其奇機実ニ造化ノ妙工ト云</ab>
+<ab xml:id="c006R06" type="column" n="R06">ヘシ此液ニ三種アリ即チ</ab>
+<ab xml:id="c006R07" type="column" n="R07">第一ハ虚危ノ所ニ在リ形球<unclear>闕</unclear>ニ磨琢シタル硝子ノ如シ</ab>
+<ab xml:id="c006R08" type="column" n="R08">名ケテコレヲ水晶液ト云ス虚室壁ノ所ニ細絡<hi rend="small">スヒール</hi>在テ此ヲ</ab>
+<ab xml:id="c006R09" type="column" n="R09">包圍ス名ケ智帯<hi rend="small">ウエイセバント</hi>ト云コレ睫毛ノ如キ細絡ヲ以テ成ス又</ab>
+<ab xml:id="c006R10" type="column" n="R10">水晶液ト云ハ質鮮明透徹スル薄皮累<unclear>種</unclear>包裏シテ其皮ト</ab>
+<ab xml:id="c006R11" type="column" n="R11">皮トノ間ニ液アリテ体ヲナスモノナリ</ab>
+<ab xml:id="c006L01" type="column" n="L01">第二ハ室元角心ノ内点ヲ以テ画ク所ニ在ル液ニ〆コレ</ab>
+<ab xml:id="c006L02" type="column" n="L02">ヲ水様液ト云此液ハ漏泄シテテ亦再ヒ生スルナリ</ab>
+<ab xml:id="c006L03" type="column" n="L03">第一ハ奎ニ在ルモノニテ質鎔化シタル硝子ニ似テ水様</ab>
+<ab xml:id="c006L04" type="column" n="L04">液ヨリハ硬ク水晶液ヨリハ軟柔ナリコレヲ名テ硝子ト</ab>
+<ab xml:id="c006L05" type="column" n="L05">ト云フ斗女牛ノ處ニ拠ル此奇機造化ノ妙工ニアラシカ</ab>
+<ab xml:id="c006L06" type="column" n="L06">萬物ノ気光透徹玲瓏ノ角膜ヨリ透入シテ球<unclear>闕</unclear>形ノ水晶</ab>
+<ab xml:id="c006L07" type="column" n="L07">液ニ至リ水晶液ヨリハ又羅紋膜ニ映シ羅紋膜ニ於テ其</ab>
+<ab xml:id="c006L08" type="column" n="L08">視物ノ形景ヲ画クナリ又眼珠三重ノ膜ヲ以テ累裏シ其</ab>
+<ab xml:id="c006L09" type="column" n="L09">外膜角様ナルモノハ外傷或ハ打テ或ハ突キテモ容易ニ</ab>
+<ab xml:id="c006L10" type="column" n="L10">眼中ノ諸具ニ徹セサラシメンカ為メニ設タルモノナリ</ab>
+<ab xml:id="c006L11" type="column" n="L11">故ニ人眼目ヲ或ハ打チ或ハ突クトイヘ𪜈此角膜ヲ以テ</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">防ク故ニ内部ヲ傷損スルヿ稀レナリ</ab>
+<ab xml:id="c007R02" type="column" n="R02">眼目ノ諸<unclear>品</unclear>及具位置右ノ如シ以下又此諸具ヲ以テ物ヲ</ab>
+<ab xml:id="c007R03" type="column" n="R03">視ルノ理ヲ示サン即萬物眼ニ視ユルト云ハ各物ノ形景</ab>
+<ab xml:id="c007R04" type="column" n="R04">羅紋膜ニ透映シコレニ画クナリ其形景ノ羅紋膜ニ映ス</ab>
+<ab xml:id="c007R05" type="column" n="R05">ルノ順路ハ假令ハ角ハ眼ニ向<unclear>フ</unclear>物体ナリ角元氐ハ其物</ab>
+<ab xml:id="c007R06" type="column" n="R06">体ノ眼ニ映スル気光線ナリ此気光線ハ最初ニ元ノ角膜</ab>
+<ab xml:id="c007R07" type="column" n="R07">ニ透映シコレヨリ又房ノ水晶液ニ至リコレヨリシテ心</ab>
+<ab xml:id="c007R08" type="column" n="R08">尾箕ノ羅紋膜ニ聚映シ此処ニ其物形ヲ画ク</ab>
+<ab xml:id="c007R09" type="column" n="R09">問　師ノ云ヿヤ良シ然リトイヘ𪜈師ノ言フトコロハ我</ab>
+<ab xml:id="c007R10" type="column" n="R10">眼目ニ反倒シテ映スルナリ実ニ<unclear>実</unclear><hi rend="small"><unclear>り</unclear></hi>ニ<hi rend="small"><unclear>り</unclear></hi>我レハ物ヲ反倒シテ</ab>
+<ab xml:id="c007R11" type="column" n="R11">視タルヿナシ</ab>
+<ab xml:id="c007L01" type="column" n="L01">答　諾然リ諸物形透映シテ羅紋膜ニ画クヿ皆反倒シタ</ab>
+<ab xml:id="c007L02" type="column" n="L02">リ</ab>
+<ab xml:id="c007L03" type="column" n="L03">問　反倒シテ映スル物ヲ如何シテ又コレヲ正直ニ視ル</ab>
+<ab xml:id="c007L04" type="column" n="L04">ヤ</ab>
+<ab xml:id="c007L05" type="column" n="L05">答視ルハ精心ニ極思スルナリ羅紋膜ニハ其形反倒シテ</ab>
+<ab xml:id="c007L06" type="column" n="L06">映スレハ精心有ル故ニ正直ニ在ル物ハ正直ニ見ヘ反倒</ab>
+<ab xml:id="c007L07" type="column" n="L07">シタルハ反倒シテ見ユルレ精心ヲ然ラシムル所ナリ又</ab>
+<ab xml:id="c007L08" type="column" n="L08">焉ンソ反倒シテ映スルハ正形ヲ見正直ニ映スルハ反倒</ab>
+<ab xml:id="c007L09" type="column" n="L09">シテ視ユルト云ノ論ニ及ハン如何トナレハ若シ我ニ正</ab>
+<ab xml:id="c007L10" type="column" n="L10">直ニ視ヘシ物ハ正真ニ羅紋膜ニ映シ反倒シテ視ヘルモ</ab>
+<ab xml:id="c007L11" type="column" n="L11">ノ反倒シテ羅紋膜ニ映スト云ハヽ試ニ我頭ノ屈シ両股</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">ノ間ヨリ後ロニ在ル物ヲ望視スヘシ眼ヲ逆ニナスニ因</ab>
+<ab xml:id="c008R02" type="column" n="R02">テ以前ニ羅紋膜ノ上邊ニ映シタルハ下邊ニ映シ下邊ニ</ab>
+<ab xml:id="c008R03" type="column" n="R03">映シタルハ上邊ニ映シテ以前ニ相反スル此ニ因テ反倒</ab>
+<ab xml:id="c008R04" type="column" n="R04">シテ我レニ視ユルハツナリ否ヤ猶其正真ヲ視ルニアラ</ab>
+<ab xml:id="c008R05" type="column" n="R05">サランヤコレニ因テ豈羅紋膜ニ映スルヲ以テ物ヲ視ル</ab>
+<ab xml:id="c008R06" type="column" n="R06">ヲ論センヤ此沈深ノ止理或家ニ於テハ尚解ス可ラサル</ab>
+<ab xml:id="c008R07" type="column" n="R07">モノトス右ノ理ヲ以テ映スルト視ルトハ相反シ視ルト</ab>
+<ab xml:id="c008R08" type="column" n="R08">云ハ眼前ニ顕レルニ随テ精心ノ極思スル所ナルヲ知ル</ab>
+<ab xml:id="c008R09" type="column" n="R09">ヘシ但シ其極思スルニハ又各其比例アリコレニ因テ高</ab>
+<ab xml:id="c008R10" type="column" n="R10">塔ノ上ニ在ル風車ハコレヲ地ニ下シテ視ルハ遥ニ大ナ</ab>
+<ab xml:id="c008R11" type="column" n="R11">リコレ其傍ニ在ル物ト心ニ比例シ且其<unclear>寄</unclear>タルノ相距ヲ</ab>
+<ab xml:id="c008L01" type="column" n="L01">異ニスレハナリ試ニ問フ今コレ同シ大サナリ倚子ヲ以</ab>
+<ab xml:id="c008L02" type="column" n="L02">テ一ハ汝ヲ距ルヿ四尺一ハ汝ヲ距ルヿ一丈六尺ノ処ニ</ab>
+<ab xml:id="c008L03" type="column" n="L03">置キタリ何レカ汝ニ大ニ視ユルヤ</ab>
+<ab xml:id="c008L04" type="column" n="L04">答我レコレ知レス理ハ其四尺ヲ離ル物大ニ視ルハツナ</ab>
+<ab xml:id="c008L05" type="column" n="L05">レ𪜈視ユル處ハ彼ト是ト其大小相合シ</ab>
+<ab xml:id="c008L06" type="column" n="L06">問　其大小異ナラサル乎　義或汝カ言ヿコレ數理家ハ</ab>
+<ab xml:id="c008L07" type="column" n="L07">理ヲ示ス法ナリ今汝ニコレヲ數理ノ以テ示サン蓋シ物</ab>
+<ab xml:id="c008L08" type="column" n="L08">体ノ羅紋膜ニ映スルヿノ縮小スルハ其相距ノ再自乘ノ</ab>
+<ab xml:id="c008L09" type="column" n="L09">比例ニナル一丈六尺ハ四尺ノ四倍ナリ即其一丈六尺ヲ</ab>
+<ab xml:id="c008L10" type="column" n="L10">離レタル倚子ノ其四尺ノ隔テタルヨリ縮小シ映スルヿ</ab>
+<ab xml:id="c008L11" type="column" n="L11">六十四倍ス<hi rend="small">即コレ立｜方<unclear>ハ</unclear>四<unclear>色</unclear></hi>コレニ依テ其四尺ヲ距レタルヨリ</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">一丈六尺ヲ距タル物ノ小ク視ユルヿ六十四倍ス</ab>
+<ab xml:id="c009R02" type="column" n="R02">問師ノ言フヿヤ然ルヘシ然リト雖モ我ニハ其一丈六尺</ab>
+<ab xml:id="c009R03" type="column" n="R03">ヲ隔テタル物ノ四尺隔テタルヨリ縮小シ視ルヿ豈六十</ab>
+<ab xml:id="c009R04" type="column" n="R04">四倍ナランヤ只三倍モ<hi rend="small">レ</hi>ニ足ラス</ab>
+<ab xml:id="c009R05" type="column" n="R05">答　汝二條ノ糸ヲ以テ平行ニ張リ此糸ノ間ヨリコレヲ</ab>
+<ab xml:id="c009R06" type="column" n="R06">見ヨ其理明ナリ即四尺ヲ隔テタル倚子ノ全形ヲ視ルタ</ab>
+<ab xml:id="c009R07" type="column" n="R07">メニ張リタル糸ノ幅ト一丈六尺ヲ距タルノ全形ヲ視ル</ab>
+<ab xml:id="c009R08" type="column" n="R08">タメニ張リタル糸ノ幅ト其廣狭ヲナスノ差ヒ右ニ示ス</ab>
+<ab xml:id="c009R09" type="column" n="R09">比例ノ如シ斯ノ如ク爰ニ證ヲ引クモ唯映スルト視ルト</ab>
+<ab xml:id="c009R10" type="column" n="R10">ノ別アルヿヲ示サント<unclear>タ</unclear>ナリ即我カ今視ル所ノ高塔ハ</ab>
+<ab xml:id="c009R11" type="column" n="R11">羅紋膜ニハ反倒シテ其頂<unclear>ヘ</unclear>尖レハ方下ニナリテ映シタ</ab>
+<ab xml:id="c009L01" type="column" n="L01">リ然レ𪜈其塔ノ尖ル方ニ天雲アリ且我カ立ツ足下ニ地</ab>
+<ab xml:id="c009L02" type="column" n="L02">モ塔ノ礎<hi rend="small">イシスエ</hi>ノ在ル所モ同シク此地面ナレハ精心ニコレヲ</ab>
+<ab xml:id="c009L03" type="column" n="L03">比較シテカレモ我モ同様ニ直立スルヿヲ極思スルコレ</ab>
+<ab xml:id="c009L04" type="column" n="L04">所謂比較ニ因テ真視スルノ理ナリ</ab>
+<ab xml:id="c009L05" type="column" n="L05">物体我カ眼ヲ遠ク隔タルホト其形景縮小シテ我カ羅紋</ab>
+<ab xml:id="c009L06" type="column" n="L06">膜ニ映ス其漸ク縮小シ映スルヿ再自乘方ニナル即物景</ab>
+<ab xml:id="c009L07" type="column" n="L07">縮小シテ形状混雑シ且漸ク縮小シテ其形景羅紋膜ヲ離</ab>
+<ab xml:id="c009L08" type="column" n="L08">ルコレ視ユサルノ極ナリコレヲ又大ニナシテ尚視セシ</ab>
+<ab xml:id="c009L09" type="column" n="L09">ムルハ凸凹ノ硝子ナリ即望遠人爰ニ物ノ大ニ視ルヿヲ</ab>
+<ab xml:id="c009L10" type="column" n="L10">説カシ即物体ノ大小ニ因テ眼ニ近クルホト羅紋膜ニ廣</ab>
+<ab xml:id="c009L11" type="column" n="L11">大ニ映スル此廣大ニ映スルハ比例亦其遠カル縮小スル</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">ト同シ故ニ物ヲ甚タ近キニ於テ見レハ甚大ニ視ルナリ</ab>
+<ab xml:id="c010R02" type="column" n="R02">問　師ノ云ヿヤ良シ然リトイヘ𪜈我レ物ヲ眼ニ近接ノ</ab>
+<ab xml:id="c010R03" type="column" n="R03">視ルニ更ニ視ヘスコレ何ナル所以ナルヤ</ab>
+<ab xml:id="c010R04" type="column" n="R04">答　物ヲ鮮明ニ視ルノ極ハ眼ヨリ七八寸ヲ距タル所ナリ</ab>
+<ab xml:id="c010R05" type="column" n="R05">眼ニ近スルヿ此度ヲ過レハ眼ニ入ル気光斜行シテ聚映</ab>
+<ab xml:id="c010R06" type="column" n="R06">スル常度ノ所ヲ過キ即羅紋膜ノ後ロ斗牛女ノ所ニ至ル</ab>
+<ab xml:id="c010R07" type="column" n="R07">此処ニ於テハ視ルヿ能ワサルナリ又眼ニ近接シテコレ</ab>
+<ab xml:id="c010R08" type="column" n="R08">ヲ大ニ〆視ルニ小凸凹ノ硝子ヲ以テスコレヲ用テ視レ</ab>
+<ab xml:id="c010R09" type="column" n="R09">ハ物体ノ気光尖先ツコレニ聚映スル故ニ<unclear>其</unclear>気光羅紋膜</ab>
+<ab xml:id="c010R10" type="column" n="R10">ノ程良キ所ニ至ル乃凸凹ノ硝子ハ只物体ノ気光ヲ眼ニ</ab>
+<ab xml:id="c010R11" type="column" n="R11">近ク引キ寄セ明ラカニ視セルノミノモノニ〆大ニ視ユ</ab>
+<ab xml:id="c010L01" type="column" n="L01">ルハツノ物体ノ自然存在スル所ナリ如何トナレハ眼ヲ</ab>
+<ab xml:id="c010L02" type="column" n="L02">距ルヿ一寸ニ〆視ルノ大サト六寸ヲ距テ視ルノ大サト</ab>
+<ab xml:id="c010L03" type="column" n="L03">ハ其美ヒ少カラス即六寸ヲ距ル物ヨリ一寸ヲ距テ視ル</ab>
+<ab xml:id="c010L04" type="column" n="L04">物ノ羅紋膜ニ大ニ映スルヿ二百十六倍ス老人ノ恒ニ凸</ab>
+<ab xml:id="c010L05" type="column" n="L05">凹ノ眼鏡ヲ用ユル即コレニ因テナリ都テ年ノ老ヘルホ</ab>
+<ab xml:id="c010L06" type="column" n="L06">ト角膜扁平ニナル扁平ニナルカ故ニ気光羅紋膜ニ聚映</ab>
+<ab xml:id="c010L07" type="column" n="L07">セス遠ク斗牛女ノ処ニ至テ明ラカニ見ヘスコレニ凸凹</ab>
+<ab xml:id="c010L08" type="column" n="L08">ノ眼鏡ヲ用ユレハ角膜扁平ナルヲ補ヒ即角膜ノ本複セ</ab>
+<ab xml:id="c010L09" type="column" n="L09">シ形ニナル故ニ良ク視ルヿヲ得ルナリ則チ年ノ老ヘル</ab>
+<ab xml:id="c010L10" type="column" n="L10">ホト愈〻凸凹ノ眼鏡ヲ用ユルナリ</ab>
+<ab xml:id="c010L11" type="column" n="L11">問　我師ノ言フヿヨク理會セリ然リトイヘ𪜈我レ數〻</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">若年ノ人ノ眼鏡ヲ用ユルヲ見タリコレハ如何ナルモノ</ab>
+<ab xml:id="c011R02" type="column" n="R02">ナルソ</ab>
+<ab xml:id="c011R03" type="column" n="R03">答　若年ノ人眼鏡ヲ用ユルニ或ハ戯ニスルアリ或ハ近</ab>
+<ab xml:id="c011R04" type="column" n="R04">視眼ニ因テ用ユルアリ此症ハ皆凹凹ノ眼鏡ヲ用ユ然ラ</ab>
+<ab xml:id="c011R05" type="column" n="R05">サレハ<unclear>書</unclear>記<unclear>書</unclear>讀スルニ紙ニ鼻ヲ接セサレハ視ルヿ能ワ</ab>
+<ab xml:id="c011R06" type="column" n="R06">ス尤モ此症ノ人物ヲ視ルニ至テ尋常眼ヲ以視ルヨリ稍</ab>
+<ab xml:id="c011R07" type="column" n="R07">鮮明ニ視ユルヿナリ予嘗テ數<unclear>〻</unclear>顕微鏡ヲ以テモ視分チ</ab>
+<ab xml:id="c011R08" type="column" n="R08">易カラサルホト　眼ニテ細<unclear>書</unclear>スル人ヲ視タリ倘其物ヲ</ab>
+<ab xml:id="c011R09" type="column" n="R09">眼ニ近接セサレハ視ヘスト云フ所以ハ即其人ノ眼目凸</ab>
+<ab xml:id="c011R10" type="column" n="R10">凹常度ニ過レハナリ常度ニ過テ凸凹ナル故ニ気光ノ聚</ab>
+<ab xml:id="c011R11" type="column" n="R11">映スルヿ尋常眼ヨリ速ナリ速ナル故ニ我物ヲ視ルカ如</ab>
+<ab xml:id="c011L01" type="column" n="L01">ク眼ヲ離セハ其物ノ気光羅紋膜ニ及ハス硝子様液ニ於</ab>
+<ab xml:id="c011L02" type="column" n="L02">テ聚映ス故ニコレヲ明ラカニ視ルヿ能ワス都テ物ヲ視</ab>
+<ab xml:id="c011L03" type="column" n="L03">ルニハ気光ノ羅紋膜ニ届ク処ニ置カサレハ視ヘサルナ</ab>
+<ab xml:id="c011L04" type="column" n="L04">リ</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/11"/>
+<ab xml:id="c012L01" type="label" n="L01">泰西眼科全書</ab>
+<ab xml:id="c012L02" type="label" n="L02">近視眼</ab>
+<ab xml:id="c012L03" type="column" n="L03">此症ハ遠ク離レタル所ノ物ハ視ヘ難ク近ク眼ニ附接ス</ab>
+<ab xml:id="c012L04" type="column" n="L04">ル物ハ視ユ蓋シ此症ハ都テ二尺ヨリ遠クハ視ユス又但</ab>
+<ab xml:id="c012L05" type="column" n="L05">二寸六寸或ハ九寸程ノ間視ユル症アリ</ab>
+<ab xml:id="c012L06" type="column" n="L06">近キ病因ハ物体ノ気光尖カ羅紋膜ニ至リ届カサルナリ</ab>
+<ab xml:id="c012L07" type="column" n="L07">按ニ物体ノ気光尖ハ眼目ノ形ニ證テ或ハ遠ク隔リテ</ab>
+<ab xml:id="c012L08" type="column" n="L08">モ眼中ニ到映シ或又近ク眼ニ附接セサレハ到映セサ</ab>
+<ab xml:id="c012L09" type="column" n="L09">ルモノナリ後ノ面解ヲ視テ其理アルヿヲ知ルヘシ</ab>
+<ab xml:id="c012L10" type="label" n="L10">種類</ab>
+<ab xml:id="c012L11" type="column" n="L11">第一　角膜ノ甚タ凸凹ナルヨリ起ル症　此凸凹ハ稟賦</ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">自然ノモノアリ或ハ水液聚満シテ成ルモノアリ此近視</ab>
+<ab xml:id="c013R02" type="column" n="R02">膜ハ一日ハ快ク次日悪キモノナリ故ニ眼水腫ノ初發ニ</ab>
+<ab xml:id="c013R03" type="column" n="R03">此症ヲ發スルナリ</ab>
+<ab xml:id="c013R04" type="column" n="R04">治法　通泄<unclear>滌</unclear><hi rend="small">デキ</hi>除ノ剤ヲ用ユヘシ但シ稟受自然ノ症ハ老</ab>
+<ab xml:id="c013R05" type="column" n="R05">年ニ至ルヲ待ツヘシ</ab>
+<ab xml:id="c013R06" type="column" n="R06">按ニ総テ老年ニ至ルハ血液不足シテ角膜及水晶液扁</ab>
+<ab xml:id="c013R07" type="column" n="R07">平ニナリ自力ラ<unclear>其</unclear>凸凹ナル眼面常度ニ至ル故ニ此稟</ab>
+<ab xml:id="c013R08" type="column" n="R08">受自然ノ症ハ老年ニ至テ治スルヿアルナリ後ノ遠視</ab>
+<ab xml:id="c013R09" type="column" n="R09">眼第六症ト其理相反ス参考スヘシ</ab>
+<ab xml:id="c013R10" type="column" n="R10">第二　眼珠大ニ延長スルヨリ發スル症　此ハ自然稟受</ab>
+<ab xml:id="c013R11" type="column" n="R11">ニ如此モノアリ或ハ眼液カ眼中ニ聚満スルヨリ起ルモ</ab>
+<ab xml:id="c013L01" type="column" n="L01">ノアリ此ハ毎時細工人ナト微細ノ物ヲ視ルモノ則チ象</ab>
+<ab xml:id="c013L02" type="column" n="L02">眼彫鏤ノ業ヲ為スモノ等ナリ或ハ多ク讀<unclear>書</unclear>ヲ勉ルモノ</ab>
+<ab xml:id="c013L03" type="column" n="L03">爾後ニ近眼ヲ発スルヿアリ</ab>
+<ab xml:id="c013L04" type="column" n="L04">治法　各其病トナル支業ヲ休ムヘシ</ab>
+<ab xml:id="c013L05" type="column" n="L05">第三　水晶液ノ前面子瞳甚タ凸凹ナルヨリ起ル症　此ハ</ab>
+<ab xml:id="c013L06" type="column" n="L06">稟賦自然ニ如此モノアリ</ab>
+<ab xml:id="c013L07" type="column" n="L07">蓋シ此症ハ諸〻ノ物体形景縮小ニシ角膜ニ映ス乃チ角</ab>
+<ab xml:id="c013L08" type="column" n="L08">膜水晶液或ハ硝子液ノ前面凸凹ナルホト物体愈〻縮小</ab>
+<ab xml:id="c013L09" type="column" n="L09">シテ眼ニ映スルナリ如何トナレハ物体ノ気光尖ヲ為ス</ab>
+<ab xml:id="c013L10" type="column" n="L10">其物体ト気光尖ト遠近ハ眼目ノ形状即眼面ノ圓周径ノ</ab>
+<ab xml:id="c013L11" type="column" n="L11">大小ニ因ル故ニ角膜或ハ水晶液ノ凸凹ナル程愈〻物形</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">近ニ於テ映スルナリ</ab>
+<ab xml:id="c014R02" type="column" n="R02">按ニ眼ニ視ル物ノ気光尖ヲ為ス<unclear>其</unclear>視ル物ト<unclear>其</unclear>気光尖</ab>
+<ab xml:id="c014R03" type="caption" n="R03">尋常眼視物図</ab>
+<ab xml:id="c014L01" type="column" n="L01">ヲ為ス所ノ遠近ト云ヿハ假令ハ甲ハ物体ニ〆即眼ニ視</ab>
+<ab xml:id="c014L02" type="column" n="L02">ル物ナリ乙ハ視ハ物ノ気光尖ヲ為ス所ナリ戊ハ気光尖</ab>
+<ab xml:id="c014L03" type="column" n="L03">ノ遠近相距ナリ丙ハ眼面<hi rend="small">球ノ誤乎</hi>ノ圓周ナリ丁ハ眼面圓周ノ径</ab>
+<ab xml:id="c014L04" type="column" n="L04">ナリ己ハ眼面ノ形状ナリ此レヲ先ツ尋常ナル眼面ナル</ab>
+<ab xml:id="c014L05" type="column" n="L05">者ノ物ヲ視ル圖ト定メテ又左ニ所謂凸凹ノ眼面ナル者</ab>
+<ab xml:id="c014L06" type="column" n="L06">ノ圖ヲ設テコレニ右ノ尋常ノ眼面ノ圖ヲ合セ写シテ尋</ab>
+<ab xml:id="c014L07" type="column" n="L07">常ノ眼面ト凸凹ノ眼面ト其気光尖ノ遠近相距<hi rend="small">サル</hi>眼面ノ圓</ab>
+<ab xml:id="c014L08" type="column" n="L08">周及ヒ径ノ差アルヲ示ス即乙ハ気光尖角ハ凸凹眼ノ視</ab>
+<ab xml:id="c014L09" type="column" n="L09">ル物体元ハ<unclear>其</unclear>気光尖ノ相距氐ハ<unclear>其</unclear>眼面ノ圓周房ハ<unclear>其</unclear>圓</ab>
+<ab xml:id="c014L10" type="column" n="L10">周ノ径心ハ眼面ノ形状ナリ又丁ハ凸凹眼ト尋常眼トノ</ab>
+<ab xml:id="c014L11" type="column" n="L11">径差戊ハ気光尖ノ差ナリ則チ凸凹眼ノ物ノ最モ良ク視</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">ヘルハ尾ニ在ル物ニ〆尋常眼ノ良ク視ヘルハ庚ニ在ル</ab>
+<ab xml:id="c015R02" type="column" n="R02">物ナリコレ共ニ眼面ノ孤</ab>
+<ab xml:id="c015R03" type="caption" n="R03">凸凹眼視物図</ab>
+<ab xml:id="c015L01" type="column" n="L01">形ヲ以テ其周圍ヲ画シ<unclear>其</unclear>半径ノ當ル所ニ在ル物ナリ眼</ab>
+<ab xml:id="c015L02" type="column" n="L02">面平凹ナル者ハ物ヲ遠ク離シテ見ヘ眼形凸凹ナル者ホ</ab>
+<ab xml:id="c015L03" type="column" n="L03">ト眼ニ近ケサレハ視サルノ理ハ眼面周圓ノ大小又<unclear>其</unclear>圓</ab>
+<ab xml:id="c015L04" type="column" n="L04">径ノ長短ニ因ルカ知ルヘシ凹圓ノ眼鏡ヲ用テ物ヲ視テ</ab>
+<ab xml:id="c015L05" type="column" n="L05">此理大槩推シテ知ルヘシ</ab>
+<ab xml:id="c015L06" type="column" n="L06">第四　角膜及ヒ眼液ノ緊急<hi rend="small">ゲ<unclear>ン</unclear>トヘイト</hi>ナルヨリ起ル症　視術ニテ</ab>
+<ab xml:id="c015L07" type="column" n="L07">試ルニ緊急ナルホト気光<hi rend="small">アラ<unclear>イ</unclear>トヒユント</hi>カ気光尖ニ於テ速ニ聚ルナリ</ab>
+<ab xml:id="c015L08" type="column" n="L08">故ニ自力ラ近視ヲ為ス</ab>
+<ab xml:id="c015L09" type="column" n="L09">第五　瞳子散大ナルヨリ起ル症　凡ソ物ヲ視ルニ瞳子</ab>
+<ab xml:id="c015L10" type="column" n="L10">散開スルホト愈〻気光尖ニ聚リ映スルナリ</ab>
+<ab xml:id="c015L11" type="column" n="L11">假令ハ尋常ノ瞳子ヲ一寸ト定メ置キコレニ比シテコ</ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">レヨリ散大ナル者ハ近視スル理ヲ圖シ示サン即チ甲</ab>
+<ab xml:id="c016R02" type="column" n="R02">乙丙丁ハ尋常ノ瞳子ナリ角元ハ常度ニ廣ク所謂散大</ab>
+<ab xml:id="c016R03" type="caption" n="R03">瞳子散大眼光気尖聚映図</ab>
+<ab xml:id="c016R04" type="column" n="R04">シタル瞳子ナリ戊ハ物体己ハ気</ab>
+<ab xml:id="c016R05" type="column" n="R05">光ナリ又氐ハ物体房ハ気光ナリ心</ab>
+<ab xml:id="c016R06" type="column" n="R06">ハ尋常瞳子ト散大瞳子ト物ヲ視</ab>
+<ab xml:id="c016R07" type="column" n="R07">ルニ目ニ近クケルト遠サクルト</ab>
+<ab xml:id="c016R08" type="column" n="R08">ノ差ヒナリコレ皆如圖瞳子径ノ</ab>
+<ab xml:id="c016R09" type="column" n="R09">盈縮<hi rend="small">エイシユク｜カイカツト<unclear>ネフ</unclear></hi>ニ因テ生スルナリ</ab>
+<ab xml:id="c016R10" type="column" n="R10">第六　小児ニ發スル症　此ハ小児ハ角膜ノ凸凹ナルニ</ab>
+<ab xml:id="c016R11" type="column" n="R11">由テ近視ヲ為ス然レ𪜈年ヲ経ルニ従テ漸〻ニ遠ク視ル</ab>
+<ab xml:id="c016R12" type="column" n="R12">ナリ</ab>
+<ab xml:id="c016L01" type="column" n="L01">根治スルニハ年長ク候ツヘシ　常時ノ治法ハ黒キ管筒</ab>
+<ab xml:id="c016L02" type="column" n="L02">ノ眼鏡ナキモノヲ以テ視或ハ紙ニ小孔ヲ穿チテ視或ハ</ab>
+<ab xml:id="c016L03" type="column" n="L03">凸凹ノ眼鏡</ab>
+<ab xml:id="c016L04" type="note" n="L04"><hi rend="small">按ニ凸凹ハ凹窪ノ誤リナラン蘭<unclear>書</unclear>中<unclear>コ</unclear>レト｜ノ誤リナルヘシ近視眼ニ凸凹ノ眼鏡ヲ用ユ</hi></ab>
+<ab xml:id="c016L05" type="note" n="L05"><hi rend="small">レハ愈〻視ヘサルヲ以テ視ルヘシ｜ルノ理アルニ</hi></ab>
+<ab xml:id="c016L06" type="label" n="L06">遠視眼</ab>
+<ab xml:id="c016L07" type="column" n="L07">此症ハ眼ニ近キ物ハ視ヘ難タ却テ遠ク隔テタルモノハ</ab>
+<ab xml:id="c016L08" type="column" n="L08">ヨク視ルヿヲ得ルナリ</ab>
+<ab xml:id="c016L09" type="column" n="L09">近ク近視眼ハ小児ノ常症トスルカ如ク又遠視眼ハ老人</ab>
+<ab xml:id="c016L10" type="column" n="L10">ノ常症トスルナリ</ab>
+<ab xml:id="c016L11" type="column" n="L11">近キ病因ハ気光聚映ノ点カ坐ヲ変シテ角膜ノ後ロニ至</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">ルナリ</ab>
+<ab xml:id="c017R02" type="column" n="R02">按ニ気光聚映ノ点カ角膜ノ後ロニ至ルト云ハ假令ハ</ab>
+<ab xml:id="c017R03" type="column" n="R03">甲ハ物体アリ乙ハ尋常眼ヲ以テ視ル気光聚映ノ点即</ab>
+<ab xml:id="c017R04" type="column" n="R04">気光<unclear>去</unclear>ナリ丙ハ気光尖ノ角</ab>
+<ab xml:id="c017R05" type="column" n="R05">膜ノ後ロニ至ル所丁ハ気光</ab>
+<ab xml:id="c017R06" type="column" n="R06">尖過度ノ分ナリ　此過度ノ分</ab>
+<ab xml:id="c017R07" type="column" n="R07">ホト尋常眼ヲ以テ視ルヨリ</ab>
+<ab xml:id="c017R08" type="column" n="R08">ハ遠クニ離サヽレハ此症</ab>
+<ab xml:id="c017R09" type="column" n="R09">ル者ハ気光尖常度ノ乙ニ至ラス物良ク視ヘサルナリ</ab>
+<ab xml:id="c017R10" type="column" n="R10">即戊ハ此症ヲ得ル者ノ物ヲ視ル所ニ〆己ハ尋常眼ト</ab>
+<ab xml:id="c017R11" type="column" n="R11">遠視眼ト物ヲ視ルニ眼ヨリ離ス遠近ノ差ナリ則此己</ab>
+<ab xml:id="c017L01" type="column" n="L01">ノ差ハ丁ノ過度ト同分ナリ此症ノ起源皆眼面ノ形状</ab>
+<ab xml:id="c017L02" type="column" n="L02">瞳子ノ盈縮ニ因ル前後ヲ照シ参考スヘシ</ab>
+<ab xml:id="c017L03" type="column" n="L03">種類</ab>
+<ab xml:id="c017L04" type="column" n="L04">第一　角膜扁平ナルヨリ起ル症　此ハ角膜扁平ナルホ</ab>
+<ab xml:id="c017L05" type="column" n="L05">ト気光カ聚映スルヿ<unclear>夬</unclear>ナク且ツ敏達ナラス　此扁平ノ</ab>
+<ab xml:id="c017L06" type="column" n="L06">起原ヲ考ルニ第一ニ水様液及硝子液ノ不足缺脱スルヨ</ab>
+<ab xml:id="c017L07" type="column" n="L07">リ發ス此ハ老人ニ於テシ或ハ他ノ疾病ニ於テスルナリ</ab>
+<ab xml:id="c017L08" type="column" n="L08">第二角膜瘡痕ニ由テ扁平ナルモノ第三ニ稟賦自然ニ平</ab>
+<ab xml:id="c017L09" type="column" n="L09">扁ナルモノアリ</ab>
+<ab xml:id="c017L10" type="column" n="L10">第二　水晶液甚扁平ナルヨリ起ル症　此症ハ老人ニ起</ab>
+<ab xml:id="c017L11" type="column" n="L11">リ或ハ稟賦ニ起リ或ハ水晶液ノ減耗スルヨリ起ル</ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">第三　眼珠甚タ扁平ナルヨリ起ル症　眼珠カ扁平ナル</ab>
+<ab xml:id="c018R02" type="column" n="R02"><unclear>時</unclear>ハ角膜ト羅紋膜トノ間タ短クシテ気光聚映点ノ常度</ab>
+<ab xml:id="c018R03" type="column" n="R03">カ眼面ノ外ニ在リ故ニ尋常ノ眼ヨリハ物ヲ遠クニ置テ</ab>
+<ab xml:id="c018R04" type="column" n="R04">視サルハ良ク視得ルヿ能ワス</ab>
+<ab xml:id="c018R05" type="column" n="R05">按スルニ此角膜ト羅紋膜トノ間タ短クシテ気光聚映</ab>
+<ab xml:id="c018R06" type="column" n="R06">点ノ常度カ眼面ノ外ニ在ルト云フハ假令ハ尋常眼ナ</ab>
+<ab xml:id="c018R07" type="column" n="R07">レハ羅紋膜甲ニ在リ然ルニコレハ角膜及羅紋膜扁平</ab>
+<ab xml:id="c018R08" type="column" n="R08">ニナリテ<unclear>元</unclear>ノ半径ヨリ丙ノ半径縮小ナルノ差丁ノ如</ab>
+<ab xml:id="c018R09" type="column" n="R09">シ如斯乙ノ半径ト丙ノ半径ト同等ナラサレ𪜈気光聚</ab>
+<ab xml:id="c018R10" type="column" n="R10">映ノ点ハ眼心ノ径ニ因ルモノナル故ニ戊ノ眼面ヲ過</ab>
+<ab xml:id="c018R11" type="column" n="R11">テ甲ニ在リ甲ニ在ル故ニ尋常眼ノ物ヲ視ル其物ト眼</ab>
+<ab xml:id="c018L01" type="column" n="L01">面トノ相距ヨリ此扁平眼</ab>
+<ab xml:id="c018L02" type="column" n="L02">ノ物ヲ視ル<unclear>其</unclear>物ト眼面ト</ab>
+<ab xml:id="c018L03" type="column" n="L03">ノ間ヲ遠ク隔ツルノ差ヒ</ab>
+<ab xml:id="c018L04" type="column" n="L04">丁ノ如シコレ全ク乙ノ半</ab>
+<ab xml:id="c018L05" type="column" n="L05">径ト丙ノ半径ト相等シカ</ab>
+<ab xml:id="c018L06" type="column" n="L06">ラサルニ因テ此症ヲ發ス</ab>
+<ab xml:id="c018L07" type="column" n="L07">ルナリ前ノ近視眼第二ノ</ab>
+<ab xml:id="c018L08" type="column" n="L08">症ト相反スルノ症ナリ</ab>
+<ab xml:id="c018L09" type="column" n="L09">第四　角膜或ハ眼液ノ緊急ナラス弛緩ナルヨリ起ル症</ab>
+<ab xml:id="c018L10" type="column" n="L10">此ハ眼膜及眼液緊急ナラサルホト気光カ聚映スルヿ<unclear>寡</unclear></ab>
+<ab xml:id="c018L11" type="column" n="L11">シ</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">此ハ気ヲ経ルニ随テ自カラ治スルナリ何トナレハ老人ハ</ab>
+<ab xml:id="c019R02" type="column" n="R02">角膜及水晶液緊<hi rend="small">ハス</hi>固<hi rend="small">テル</hi>スルナリ　何症ハ或ハ自然ニ復治シ</ab>
+<ab xml:id="c019R03" type="column" n="R03">テ既ニ用ヒ来リシ凸凹ナル眼鏡モ遂ニハ不用トナルヿ</ab>
+<ab xml:id="c019R04" type="column" n="R04">アリ</ab>
+<ab xml:id="c019R05" type="column" n="R05">第五　平常遠ク隔タル物ヲ視ルヨリ遂ニ此症トナル</ab>
+<ab xml:id="c019R06" type="column" n="R06">モノアリ則チ視術家常ニ此症ヲ起スモノナリ然レ𪜈其</ab>
+<ab xml:id="c019R07" type="column" n="R07">起原ノ理未詳</ab>
+<ab xml:id="c019R08" type="column" n="R08">第六　老人ニ發スル症　此ハ起原種〻アリ則チ血液不</ab>
+<ab xml:id="c019R09" type="column" n="R09">足スル<unclear>キ</unclear>ハ角膜及水晶液扁平ニナリ及ヒ眼珠短小ニナ</ab>
+<ab xml:id="c019R10" type="column" n="R10">ルナリ　凡ソ如此眼珠短小及ヒ角膜水晶液扁平ニナル</ab>
+<ab xml:id="c019R11" type="column" n="R11">ヲ以テ以前ニ近視眼アルモノハ自ラ復治シ且ツ凸凹ノ</ab>
+<ab xml:id="c019L01" type="column" n="L01">眼鏡ヲ用ルニ及ハサルヿニナル</ab>
+<ab xml:id="c019L02" type="column" n="L02">第七　物ヲ眼ニ近ク附接シ視ルヿ過度ヨリスル症　物</ab>
+<ab xml:id="c019L03" type="column" n="L03">ノ大小ニ因テ甚タ眼ニ近ク接スレハ視ヘサルモノ是</ab>
+<ab xml:id="c019L04" type="column" n="L04">全ク大物ノ気光尖ハ小物ノ気光尖ニ比スレハ遥ニ大ナ</ab>
+<ab xml:id="c019L05" type="column" n="L05">ルニ因テ此ヲ眼ニ近ク置テ見ル<unclear>キ</unclear>ハ其気光尖眼ニ映シ</ab>
+<ab xml:id="c019L06" type="column" n="L06">過レハナリ</ab>
+<ab xml:id="c019L07" type="column" n="L07">按ニ視ル物ノ大小ニ因リ視</ab>
+<ab xml:id="c019L08" type="column" n="L08">ル人ノ眼面ノ状ニ因リテコ</ab>
+<ab xml:id="c019L09" type="column" n="L09">レヲ眼ヨリ離スノ相距ハソ</ab>
+<ab xml:id="c019L10" type="column" n="L10">レソレニ定規アリ相假ハ甲</ab>
+<ab xml:id="c019L11" type="column" n="L11">ハ視ル物ニ〆乙ハ気光尖ニ</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">コレ則チ物ヲ視ルノ定規ニシテ眼面ニ随フトコロノ</ab>
+<ab xml:id="c020R02" type="column" n="R02">相距トス然ルヲ今物ヲ丙ニ置テ視ルトキハ其気光尖</ab>
+<ab xml:id="c020R03" type="column" n="R03">丁ニ至ル故ニ定規ヲ背キ視ル物分明ナラスコレ乙丁</ab>
+<ab xml:id="c020R04" type="column" n="R04">ノ過度ヨリスル所ナリ</ab>
+<ab xml:id="c020R05" type="column" n="R05">第八瞳子ノ収小ヨリ起ル症ニ瞳子ノ収小ナルホト気光</ab>
+<ab xml:id="c020R06" type="column" n="R06">尖カ眼ト常度ヲ過キル故ニ遠ク物ヲ離サヽレハ眼ニ映</ab>
+<ab xml:id="c020R07" type="column" n="R07">セス</ab>
+<ab xml:id="c020R08" type="column" n="R08">按ニ角元氐房ヲ尋常ノ瞳子形トシ心ハ物ヲ視ルノ自</ab>
+<ab xml:id="c020R09" type="column" n="R09">然定規ノ相距トス又斗牛女虚ヲ収小ノ瞳子トシ尾ヲ</ab>
+<ab xml:id="c020R10" type="column" n="R10">収小ノ瞳子ヲ以テ視ルノ相距トス則チ尋常ノ瞳子ノ</ab>
+<ab xml:id="c020R11" type="column" n="R11">人ト収小瞳子ノ人小物ヲ視ルニコレヲ眼ヨリ離スノ</ab>
+<ab xml:id="c020L01" type="column" n="L01">差ヒ尾心ノ如シ尚瞳子収小スルホト遠視スルヿ<unclear>圖</unclear>ヲ</ab>
+<ab xml:id="c020L02" type="column" n="L02">視テ辨識スヘシ</ab>
+<ab xml:id="c020L03" type="column" n="L03">此症ハ時来テ自カラ治スルニ非レハ術ヲ以テ根治スル</ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">ヿ能ワス然レ𪜈當時ノ治法ハ凸凹ノ眼鏡ヲ用ユヘシ凸</ab>
+<ab xml:id="c021R02" type="column" n="R02">凹ノ眼鏡ハ遠ク距テ視ルカ如クニ其気光尖ヲ映セシム</ab>
+<ab xml:id="c021R03" type="column" n="R03">レハナリ</ab>
+<ab xml:id="c021R04" type="column" n="R04">第九　水銀剤ヲ用ルヨリ起ル症　此症ハ患者眼ニ壓ス</ab>
+<ab xml:id="c021R05" type="column" n="R05">カ如キ痛ヲ覺ユ眼ニ觸レハ痛ミ益スヿヲ覺ユ眼珠強拘</ab>
+<ab xml:id="c021R06" type="column" n="R06">スルカ如ク且ツ眼ヲ轉運シ難シ又眼ニ近ク傍ニヨルモ</ab>
+<ab xml:id="c021R07" type="column" n="R07">ノハ全ク視ヘス眼ニ遠ク隔チタルモノハ明白ナラサレ</ab>
+<ab xml:id="c021R08" type="column" n="R08">𪜈視ユルナリ又此症ハ未熟初發ノ黒障ニモアリ</ab>
+<ab xml:id="c021R09" type="column" n="R09">治法　錦葵葉及ヒ温湯ノ<unclear>煎薬</unclear>或ハ脚ニ刺絡ヲ施シ及ヒ</ab>
+<ab xml:id="c021R10" type="column" n="R10">阿没勒<unclear>棱</unclear>ニ甘乳酪清ヲ加ヘ用ユヘシ又眼痛休止セハ宜</ab>
+<ab xml:id="c021R11" type="column" n="R11">クタカマツカノ膏薬ヲ顳顬<hi rend="small">コメカミ</hi>ニ貼シ而メ二三七日ノ間毎朝</ab>
+<ab xml:id="c021L01" type="column" n="L01">タヱレキテルノ火炎ヲ眼ヨリ引出スヘシ又視力全ク常</ab>
+<ab xml:id="c021L02" type="column" n="L02">ニ復セハ宜ク寒水ヲ<unclear>活</unclear>シテ強壮ニスヘシ</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/21"/>
+<ab xml:id="c022L01" type="column" n="L01">欲<hi rend="small">ヨ</hi>板<hi rend="small">ハン</hi>亜<hi rend="small">ア</hi>韃<hi rend="small">ダ</hi>木<hi rend="small">ム</hi>格<hi rend="small">ク</hi>尔<hi rend="small">ル</hi>模<hi rend="small">ム</hi>斯<hi rend="small">ス</hi>此人ハ獨逸都囯「タンチグ」ナル</ab>
+<ab xml:id="c022L02" type="column" n="L02">選スル解体<unclear>書</unclear>ヲ和蘭「ハレイデン」ノ医師葉<hi rend="small">ゲ</hi>刺<hi rend="small">ラ</hi>尔<hi rend="small">ル</hi>獨<hi rend="small">デユ</hi>斯<hi rend="small">ス</hi></ab>
+<ab xml:id="c022L03" type="column" n="L03">疾<hi rend="small">ヂ</hi>骨<hi rend="small">ク</hi>甸<hi rend="small">テン</hi>ナル者翻訣メ千七百三十四年<hi rend="small">我享保十｜九年甲寅</hi>ニ刊</ab>
+<ab xml:id="c022L04" type="column" n="L04">行シタル其<unclear>書</unclear>中一百一十二葉<hi rend="small">即眼目篇｜主要第四</hi>ニ曰</ab>
+<ab xml:id="c022L05" type="column" n="L05">物ヲ視ルハ其物ヨリ眼ニ向テ光暉ヲ反映ス其光輝瞳子</ab>
+<ab xml:id="c022L06" type="column" n="L06">ヲ通シ来ルヲ諸液<hi rend="small">即所謂三｜種液ヲ云</hi>ヲ以テコレ縮小シ羅紋膜ニ</ab>
+<ab xml:id="c022L07" type="column" n="L07">於テハ其映形甚小ナレ𪜈物形全ク備ワルナリ即チ其光</ab>
+<ab xml:id="c022L08" type="column" n="L08">輝最モ覺知スル羅紋膜ニ觸ルヲ以テコレカ<unclear>脳</unclear>髓ニ通透</ab>
+<ab xml:id="c022L09" type="column" n="L09">シソレヨリ精心ニ現應スルナリ</ab>
+<ab xml:id="c022L10" type="column" n="L10">自註曰<hi rend="small">疾骨甸ノ｜説ナリ</hi>視物ノ理ヲ暗室ニ於テ試ミ視術ノ法</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">ヲ以テ此ヲ推シ考フレハ物ヲ視ル所ノ機關左ノ如シ</ab>
+<ab xml:id="c023R02" type="column" n="R02">蓋シ各自ノ物体ヨリ光暉一直線ニ眼ニ向ヒ来リ今竜</ab>
+<ab xml:id="c023R03" type="column" n="R03">角膜及ヒ瞳子ニ通透シノ水様液ニ来ル既ニ光輝今薄体</ab>
+<ab xml:id="c023R04" type="column" n="R04"><hi rend="small">空気｜ヲ云</hi>ヨリ水様液ノ如キ厚体ニ入ルニ因テ光暉尖ヲ此</ab>
+<ab xml:id="c023R05" type="column" n="R05">処ニ於テ少シク縮小ス此視術理ノ然ラシムル所ナリ</ab>
+<ab xml:id="c023R06" type="column" n="R06">而後ニ凸凹ナル水晶液ニ至リソレヨリ其次ニ位スル</ab>
+<ab xml:id="c023R07" type="column" n="R07">硝子様液ニ入リ且ツ愈〻其光輝縮小シテ羅紋膜ノ一</ab>
+<ab xml:id="c023R08" type="column" n="R08">小部ニ集會ス然リトイヘ𪜈其光輝<hi rend="small">即物形｜ヲ云</hi>尚各点<hi rend="small">物形｜ノ名</hi></ab>
+<ab xml:id="c023R09" type="column" n="R09"><hi rend="small">處｜云</hi>ヲ分明ナリ羅紋膜ニ於テハ其光輝カ動キ来ルヲ以テ</ab>
+<ab xml:id="c023R10" type="column" n="R10">嘗ニ此ニ覺知スルノミナラス尚物形カ甚縮小シ且ツ</ab>
+<ab xml:id="c023R11" type="column" n="R11">反倒シタルト雖𪜈眼ニ向フ物ノ全ク整ヒ備リタル形</ab>
+<ab xml:id="c023L01" type="column" n="L01">状ヲ生シ顕スナリ此光輝ノ動テイルノト羅紋膜ニ覺</ab>
+<ab xml:id="c023L02" type="column" n="L02">知スルノカ直ニ視神経ニ觸レテソレヨリ<unclear>脳</unclear>心ニ送リ</ab>
+<ab xml:id="c023L03" type="column" n="L03">此所ニ於テ物形ヲ弁知スルナリ即物ヲ視ルト云ハ斯</ab>
+<ab xml:id="c023L04" type="column" n="L04">ノ如ク一箇ノ外觸内感<hi rend="small">ライテルレイキシン</hi>ニメ眼ニ入ル光輝ノ扶助<hi rend="small">ビコルフ</hi>ヲ以</ab>
+<ab xml:id="c023L05" type="column" n="L05">テ諸物ノ真形ヲ精心ニ理會セラルヽナリ人ニ依テハ</ab>
+<ab xml:id="c023L06" type="column" n="L06">近視ニ<unclear>ソ</unclear>物ヲ明ラカニ視ント欲スル時ハ甚近ク此ヲ</ab>
+<ab xml:id="c023L07" type="column" n="L07">眼ニ接スルナリ又此ニ反シテ一症即別テ老人ノ如キ</ab>
+<ab xml:id="c023L08" type="column" n="L08">ハ只遠ク隔タル物ヲ見分ツヘシ此ニ依テ此ヲ老盲ト</ab>
+<ab xml:id="c023L09" type="column" n="L09">名ク此二症ノ起原即其近視スルハ鳥睛毛輪及ヒ水晶</ab>
+<ab xml:id="c023L10" type="column" n="L10">様液カ前部角膜ノ方ニ出ル<hi rend="small">按ニ眼面凸｜凹ヲナス</hi>ヲ以テナリ又</ab>
+<ab xml:id="c023L11" type="column" n="L11">其老盲ノ如キハ鳥睛毛輪及ヒ水晶液カ後部羅紋膜ノ</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">方ニ退キ寄ルヲ以テナリ<hi rend="small">按ニ此症眼面｜扁平ヲナス</hi></ab>
+<ab xml:id="c024R02" type="column" n="R02">眼力弱キモノ時トシテハ自ラ利<hi rend="small">ヨ</hi>クナルヿアリ故ニ</ab>
+<ab xml:id="c024R03" type="column" n="R03">眼鏡ヲ用ルヿハ成ル丈ケ務メテ此ヲ遅延スヘシ若シ</ab>
+<ab xml:id="c024R04" type="column" n="R04">然ラスシテ其弱ルサ通ニ眼鏡ヲ用ユレハ此力癖トナ</ab>
+<ab xml:id="c024R05" type="column" n="R05">リ其弱リタル侭ニメ居ルナリ</ab>
+<ab xml:id="c024R06" type="column" n="R06">八<hi rend="small">ハ</hi>爾<hi rend="small">ル</hi>歇<hi rend="small">ベ</hi>應<hi rend="small">イン</hi><hi rend="small">医家ナリ</hi>撰スル解体<unclear>書</unclear><hi rend="small">即千七百十八年我｜享保三年戊戌ノ刊</hi></ab>
+<ab xml:id="c024R07" type="column" n="R07"><hi rend="small">行リ</hi>ナ中二百九十六葉ニ曰</ab>
+<ab xml:id="c024R08" type="column" n="R08">眼目ノ衣膜ノ用ハ第一ニ諸液ヲ包ミ圍ムニ在リ且其角</ab>
+<ab xml:id="c024R09" type="column" n="R09">膜ノ令竜ナル部ハ光輝ヲ透徹セシムル力為メナリ第二</ab>
+<ab xml:id="c024R10" type="column" n="R10">ハ眼虹即葡萄膜ノ前面ハ此ヲ盈縮シ視物ノ助リトス第</ab>
+<ab xml:id="c024R11" type="column" n="R11">三其後面ナル羅紋膜ノ邊ヲ圍ム膜ハ光輝ヲ漏ラサス且</ab>
+<ab xml:id="c024L01" type="column" n="L01">白布ノ用ヲナシテ視物ノ形状ヲ此ハ上ニ画クナリ</ab>
+<ab xml:id="c024L02" type="column" n="L02">諸液ノ用ハ光輝ヲ通透セシムルニ在リ即一点ノ光輝ヨ</ab>
+<ab xml:id="c024L03" type="column" n="L03">リ来レハコレヲ通透セシメテ羅紋膜ニ受ケ數点来レハ</ab>
+<ab xml:id="c024L04" type="column" n="L04">數光ヲ通透シテ共ニ此ヲ羅紋膜ニ受テ自カラ物形ヲ眼</ab>
+<ab xml:id="c024L05" type="column" n="L05">底ニ画ク故ニ精心ニ外物ノ形象ヲ知リ得ルナリ</ab>
+<ab xml:id="c024L06" type="column" n="L06">必利布斯奇尔<unclear>快</unclear>意烟<hi rend="small">此人ハ「ローヘン国ノ」ナル学校ノ大学師ナリ</hi></ab>
+<ab xml:id="c024L07" type="column" n="L07">羅甸語ヲ以テ著述シタル解体<unclear>書</unclear>ヲ其門人獨明邪斯池</ab>
+<ab xml:id="c024L08" type="column" n="L08">修斯ナル者翻訣シテ千七百十一年<hi rend="small">我正徳元｜年辛卯</hi>ニ刊行シ</ab>
+<ab xml:id="c024L09" type="column" n="L09">タル其<unclear>書</unclear>中第四百令六葉ニ曰</ab>
+<ab xml:id="c024L10" type="column" n="L10">眼液ノ主要ハ物象ヨリ發出スル光輝ヲ縮小セシメテ此</ab>
+<ab xml:id="c024L11" type="column" n="L11">ヲ羅紋衣ニ致ス即物象ノ各処ヨリ来ル光輝ハ羅紋衣ノ</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01">各処ニ等シク透映シテ自ラ眼ニ向フモノヽ形ヲ眼底ニ</ab>
+<ab xml:id="c025R02" type="column" n="R02">画クナリ此ニ因テ精心其物形ヲ弁識スルヿヲ得ルナリ</ab>
+<ab xml:id="c025R03" type="column" n="R03">水晶液ノ主要ハ最モ其光輝ヲ縮小スルヿヲ扶助スルニ</ab>
+<ab xml:id="c025R04" type="column" n="R04">在リ如何トナレハ水晶液ハ質水様液ヨリハ硬ク濃ケレ</ab>
+<ab xml:id="c025R05" type="column" n="R05">ハナリ光輝此水晶液ノ中心ニ於テハ斜ニナリ殆ント直</ab>
+<ab xml:id="c025R06" type="column" n="R06">三角ニ近キ程ニ縮小ス蓋シ水晶液ハ水様液ト硝子様液</ab>
+<ab xml:id="c025R07" type="column" n="R07">トノ間ニ位シタレハ都ノ光輝ハ初ノハ薄<hi rend="small">水様液ヲ云フ</hi></ab>
+<ab xml:id="c025R08" type="column" n="R08">ニ透徹シコレヨリ膿キ<hi rend="small">水晶液｜ヲ云フ</hi>ニ入リ又此ヨリ薄キ<hi rend="small">硝子｜様液</hi></ab>
+<ab xml:id="c025R09" type="column" n="R09"><hi rend="small">ヲ｜云</hi>ニ出テ羅紋膜ニ至ルナリ即水晶液ハ前面後面共ニ凸</ab>
+<ab xml:id="c025R10" type="column" n="R10">凹ナリ凸凹ナル故ニ光輝ヲ縮小スルヿ甚シ此ニ因テ硝</ab>
+<ab xml:id="c025R11" type="column" n="R11">子様液ニ於テハ毎ニ光輝甚縮小シテアルナリ</ab>
+<ab xml:id="c025L01" type="column" n="L01">水様液ハ水晶液ノ上ニ在テ用ヲナスヿ最モ多シ此液ハ</ab>
+<ab xml:id="c025L02" type="column" n="L02">葡萄膜ニ接置シテ瞳子ノ運動ヲ助ケ且盈縮セシメ又水</ab>
+<ab xml:id="c025L03" type="column" n="L03">晶液ノ進退ヲナスヿヲ得セシメ尚且㬈熟ノ光輝眼ニ向</ab>
+<ab xml:id="c025L04" type="column" n="L04">テ来レハ此ヲ此ノ液ニ於テ程ヨク受テ防禦スルナリ</ab>
+<ab xml:id="c025L05" type="column" n="L05">硝子様液ハ光輝ヲ尚縮小シ水晶液ト羅紋膜ノ間ニ在テ</ab>
+<ab xml:id="c025L06" type="column" n="L06">質密ニメ形大ク以テ眼底ニ物形ヲ画スルニ便ナラシム</ab>
+<ab xml:id="c025L07" type="column" n="L07">武即加亜児都解体<unclear>書</unclear>即千六百九十六年中二百九十</ab>
+<ab xml:id="c025L08" type="column" n="L08">二葉ヨリ二百九十五葉ノ間ニ曰</ab>
+<ab xml:id="c025L09" type="column" n="L09">第四十六件　既ニ眼目内景ノ理ヲ説キ終リタレハ爰ニ</ab>
+<ab xml:id="c025L10" type="column" n="L10">止ムヿヲ得サルヿアリ蓋シ人肉眼ヲ以テ意ヲ注キ物体</ab>
+<ab xml:id="c025L11" type="column" n="L11">ヲ視ル時ハ其物体ヨリ眼ニ向テ微妙ノ細線様ノモ<unclear>ラ</unclear>ノ發</ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">スルナリ即爰ニ其二證ヲ説クヘシ</ab>
+<ab xml:id="c026R02" type="column" n="R02">第四十七件　清潔ノ臺<hi rend="small">タイ</hi>杯<hi rend="small">コツプ</hi><hi rend="small">ウエインカラス</hi>ヲ採テ瞳子ニ近接シ一方ノ眼</ab>
+<ab xml:id="c026R03" type="column" n="R03">ヲ閉テ此ヲ以テ明照燈火ニ向ヒ視ルヘシ必ス其臺杯ヲ</ab>
+<ab xml:id="c026R04" type="column" n="R04">端ヨリ殆ント顕微鏡ヲ以テ獣眼ヨリ取リタル水晶液ノ一</ab>
+<ab xml:id="c026R05" type="column" n="R05">片ヲ視ルニ等キ微妙ノ細線様ノモノヲ發スルヲ視ルヘ</ab>
+<ab xml:id="c026R06" type="column" n="R06">シ又眼ノ一方ヲ開キ一方ヲ閉テ其開キタル眼ノ瞳子ニ</ab>
+<ab xml:id="c026R07" type="column" n="R07">正シク手指ヲ近接シテ其指ト指トノ間ヲ少シク開キ此</ab>
+<ab xml:id="c026R08" type="column" n="R08">狭間ヨリ燈火ヲ視ルカ如キモ右ニ所謂臺杯ノ端ヨリ發</ab>
+<ab xml:id="c026R09" type="column" n="R09">スルカ如ク微妙ノ細糸様ノモノヲ視ルナリ</ab>
+<ab xml:id="c026R10" type="column" n="R10">第四十八件　角膜ハ皆細糸及其枝ト共ニ直條連綿ト並</ab>
+<ab xml:id="c026R11" type="column" n="R11">成ルモノアリ即既ニ牛眼ノ角膜ヲ取テコレヲ微細ニサ<hi rend="small">以下脱文</hi></ab>
+<ab xml:id="c026L01" type="column" n="L01">第四十九件　既ニ眼目ノ内景及膜液ノヿヲ説キタルニ</ab>
+<ab xml:id="c026L02" type="column" n="L02">因テ又我眼ニ物ヲ視ルノ理ヲ言ハン抑人眼ニ物ヲ視ル</ab>
+<ab xml:id="c026L03" type="column" n="L03">ト云ハ日<unclear>日</unclear>燈火ノ光物象ヲ照ラス其光輝我眼目ノ膜液</ab>
+<ab xml:id="c026L04" type="column" n="L04">ニ透徹シコレヨリ視神経及<unclear>脳</unclear>心ニ感現ス故ニ眼外遠隔</ab>
+<ab xml:id="c026L05" type="column" n="L05">ノ物象ヲ精心ニ知ルヿヲ得ルナリ</ab>
+<ab xml:id="c026L06" type="column" n="L06">第五十件　所謂物象ヲ照ラス其光輝ハ物ニ抵リ激ノ復</ab>
+<ab xml:id="c026L07" type="column" n="L07">タ眼ニ及映ス其反照スル光輝ハ</ab>
+<ab xml:id="c026L08" type="column" n="L08">ノ細球<hi rend="small">按ニ細球ト云フハ空気ナリ勃乙斯ニ空気ノ質ハ｜小細ナル硝子様ノ微点相集リテナルモノト云ヿ</hi></ab>
+<ab xml:id="c026L09" type="column" n="L09"><hi rend="small">即コ｜レ<unclear>シ</unclear></hi>ニ照射シ一瞬間ニ此ヲ進輸ス其コレヲ進輸スルヿ</ab>
+<ab xml:id="c026L10" type="column" n="L10">假令ハ毬ヲ壁ニ向テ打ツニ其毬壁ニ當テ再ヒ轉却スル</ab>
+<ab xml:id="c026L11" type="column" n="L11">カ如シ即此球ノ轉却スルハ毬ノ自ラ為ス所ニ非ス此ハ</ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">毬ヲ壁ニ打當ル後ニ壁ヨリ逆出スル精微ノ気毬ヲシテ</ab>
+<ab xml:id="c027R02" type="column" n="R02">押シ反スナリ此殆ント錠ノ羽ヲ下ニ撓メ屈スレハ其侭</ab>
+<ab xml:id="c027R03" type="column" n="R03">ニ屈シ居ルヿ能ワスメ自ラ復初メノ如クニ反ルカ如シ</ab>
+<ab xml:id="c027R04" type="column" n="R04">故ニ各物ニ當ル光輝ノ細気猶石ノ毬ノ如ク我カ眼目ニ</ab>
+<ab xml:id="c027R05" type="column" n="R05">向テ轉却シコレカ<unclear>脳</unclear>液ヲ壓搾スルナリ</ab>
+<ab xml:id="c027R06" type="column" n="R06">第五十一件　光輝ハ大陽及ヒ其他斯ノ如キ諸物ヨリ壓</ab>
+<ab xml:id="c027R07" type="column" n="R07">搾シテ甚タ迅速ニ發動スル光気ナリ即其光気ハ諸方ヨ</ab>
+<ab xml:id="c027R08" type="column" n="R08">リ須臾モ絶ヘス中間ノ空気一直線ニ向テ透徹シ及其他</ab>
+<ab xml:id="c027R09" type="column" n="R09">透明ノ諸物ニハ此力壓搾シ来テ通徹スルナリ</ab>
+<ab xml:id="c027R10" type="column" n="R10">第五十二件　凡ソ光輝此ナキ寸ハ物ヲ視ルヿ能ワス然</ab>
+<ab xml:id="c027R11" type="column" n="R11">レハ我眼ニ感應セシメ我カ視ル謂ルモノヽ源ハ即チ光</ab>
+<ab xml:id="c027L01" type="column" n="L01">輝ナリ</ab>
+<ab xml:id="c027L02" type="column" n="L02">第五十三件　物色ハ種〻ニメ黒アリ白アリ青アリ黄アリ</ab>
+<ab xml:id="c027L03" type="column" n="L03">緑アリ又雜色アリ共ニ此各物面体ノ質ニ因テ照シ来ル</ab>
+<ab xml:id="c027L04" type="column" n="L04">光輝ヲ再ヒ反映スル勢ニ相違アルヨリ生スルモノナリ</ab>
+<ab xml:id="c027L05" type="column" n="L05"><hi rend="small">按ニ此理勃乙斯窮｜理<unclear>書</unclear>ニ詳カナリ</hi>即琢磨シタル物ノ如キハ照シ来ル光</ab>
+<ab xml:id="c027L06" type="column" n="L06">輝ヲ止ク本ニ向テ反映ス此ヨリシテ白色ヲナスアリ又</ab>
+<ab xml:id="c027L07" type="column" n="L07">天鵞絨及ヒ荒毛天鵞絨ノ如キハ少モ光輝ヲ反映スル勢</ab>
+<ab xml:id="c027L08" type="column" n="L08">セナケレハ光輝皆其内ニ於テ滅スコレヨリシテ黒色ヲ</ab>
+<ab xml:id="c027L09" type="column" n="L09">ナスアリ此他青色緑色ノ如キモ皆其物体面質ノ異ナル</ab>
+<ab xml:id="c027L10" type="column" n="L10">ニ因テ反映スル所ノ光輝或ハ直角或絶角或鋭角ヲナス</ab>
+<ab xml:id="c027L11" type="column" n="L11">ナリ此ニ因テ自カラ差別ヲ生スルナリ如何トナレハ影</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">ヲ写シ視ルニ其影ヲ請ルモノヽ面体ニ因テ其影ニ濃薄</ab>
+<ab xml:id="c028R02" type="column" n="R02">ノ別アリ此レ反映スル勢ニ強弱アルニ因ルナリ即其反</ab>
+<ab xml:id="c028R03" type="column" n="R03">映スル勢ノ強弱我眼目ニモ及ヒ来ルモ其強弱ノ勢ヲ差</ab>
+<ab xml:id="c028R04" type="column" n="R04">ヘ觸ルニ因テ我眼ニ覺知スルモ此ニ随テ相違アリ色ノ</ab>
+<ab xml:id="c028R05" type="column" n="R05">生スル所即色ト云フモノ此ナリ此ノ如ク我眼ニ反映シ</ab>
+<ab xml:id="c028R06" type="column" n="R06">テ覺知感應スルノ理既ニ前件所説毬ノ轉却スルノ理ヲ</ab>
+<ab xml:id="c028R07" type="column" n="R07">推シテ明白ナリ如何トナレハ堅剛及ヒ琢磨シ滑澤ナル</ab>
+<ab xml:id="c028R08" type="column" n="R08">物ト粗糙及ヒ軟柔ナル物ニ向テ毬ヲ打チモノヽ其轉却</ab>
+<ab xml:id="c028R09" type="column" n="R09">スル勢甚タ相違アリコレ其上面ノ各〻異別ナルト前件</ab>
+<ab xml:id="c028R10" type="column" n="R10">ニ云フ錠ノ羽ノ再ヒ本ニ反ル寸發スル力如キ精微ノ気</ab>
+<ab xml:id="c028R11" type="column" n="R11">ノ反發スルトニ依ルヿ知ルベシ又透明ノ物ハ殆ント篩</ab>
+<ab xml:id="c028L01" type="column" n="L01">ノ如ク日月星火等ノ諸光ヲ濾過ルナリ</ab>
+<ab xml:id="c028L02" type="column" n="L02">第五十四件　人ノ物ノ鑒視スルハ猶暗室ノ窓ニ一小孔</ab>
+<ab xml:id="c028L03" type="column" n="L03">ヲ穿此ヲ光輝ヲ引キ其光ノ當ル所ニ白布或ハ白紙ヲ展</ab>
+<ab xml:id="c028L04" type="column" n="L04">張スレハ物形其真色ヲ備ヘテ其紙上ニ反倒シテ映現ス</ab>
+<ab xml:id="c028L05" type="column" n="L05">ルカ如シ即其小孔ニ眼鏡ヲ張レハ其形色愈〻明白透映</ab>
+<ab xml:id="c028L06" type="column" n="L06">スルナリ物形眼目ニ映シ入ルモ亦コレト全理ニメ右ノ</ab>
+<ab xml:id="c028L07" type="column" n="L07">紙ヲ用ユル所眼目ニ於テハ此ニ視神経ヲ以テス但シ受</ab>
+<ab xml:id="c028L08" type="column" n="L08">ニ異ニスル所アリ眼中ニハ正映シ右暗室中ニハ倒映ス</ab>
+<ab xml:id="c028L09" type="column" n="L09">ルナリ然レ𪜈右暗室ノ小孔ニ眼鏡二枚ヲ張レハ中ニ正</ab>
+<ab xml:id="c028L10" type="column" n="L10">映ス如何シナレハ其第二ノ眼鏡ヲ以テ初ノ倒映シタル</ab>
+<ab xml:id="c028L11" type="column" n="L11">ヲ再ヒ轉倒シテ正形トナセハナリ即其眼鏡ハ猶我眼中</ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/28"/>
+<ab xml:id="c029R01" type="column" n="R01">ノ諸液ノ官能ノ如シ形色ヲ直正ニ映セシムルナリ即チ</ab>
+<ab xml:id="c029R02" type="column" n="R02"><hi rend="small">甲丙戊｜乙丁己</hi>甲乙ハ一箇ノ塔ナリ甲ハ其頂乙ハ其足ナリ丙</ab>
+<ab xml:id="c029R03" type="column" n="R03">丁ハ眼面即右ノ暗室ナル第一ノ眼鏡ニ比ス戊己ハ水晶</ab>
+<ab xml:id="c029R04" type="column" n="R04">液ニメ右暗室ナル第二ノ眼鏡ニ比ス即甲ハ丁ニ映シ乙</ab>
+<ab xml:id="c029R05" type="column" n="R05">ハ丙ニ映メ其上下倒轉ス此ヲ又水晶液有テ其丁ヲ戊ニ受</ab>
+<ab xml:id="c029R06" type="column" n="R06">ケ丙ヲ己ニ受クルニ因テ甲ハ戊ニ映シ乙ハ己ニ映シテ</ab>
+<ab xml:id="c029R07" type="column" n="R07">此ヲ正ク視ルヿヲ得ルナリ</ab>
+<ab xml:id="c029R08" type="column" n="R08">第五十五件　物形ヲ視ルヿ毎人等シカラス其故ハ眼鏡</ab>
+<ab xml:id="c029R09" type="column" n="R09">ノ弧脊ノ厚サニ因テ大小ヲナス如ク眼モ亦眼面ノ弧脊</ab>
+<ab xml:id="c029R10" type="column" n="R10">ニ因テ差別アレハナリ即其圖ク弧脊ノ強キ眼ハ光輝多</ab>
+<ab xml:id="c029R11" type="column" n="R11">ク諸方ヨリ聚映ス即其聚映スルヿ愈多ケレハ其視ルノ</ab>
+<ab xml:id="c029L01" type="column" n="L01">形愈大ナリ</ab>
+<ab xml:id="c029L02" type="column" n="L02">第五十六件　物ト眼トノ距離遠ケレハ所視ノ角度<hi rend="small">即幅｜ヲ云</hi></ab>
+<ab xml:id="c029L03" type="column" n="L03">小ナリ故ニ小ク視ユ又其距離近キ寸ハ所視ノ角度大ナ</ab>
+<ab xml:id="c029L04" type="column" n="L04">リ故ニ大ニ視ユ此ニ因テ其距離分明ナラサル寸ハ其大</ab>
+<ab xml:id="c029L05" type="column" n="L05">小明ラカナラサルナリ</ab>
+<pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/29"/>
+<ab xml:id="c030L01" type="label" n="L01">眼目総論</ab>
+<ab xml:id="c030L02" type="column" n="L02">蒲即加児都眼目篇第十一一條曰脳及神至ヲ撰述スルノ</ab>
+<ab xml:id="c030L03" type="column" n="L03">後吾是ニ属スル眼耳舌等ヲ論著ス蓋シ眼目ハ視神至ノ</ab>
+<ab xml:id="c030L04" type="column" n="L04">圓形ニ挺出シタルモノニメ一箇ノ官能ヲ為ス故ニ吾脳ニ次テ論ス</ab>
+<ab xml:id="c030L05" type="column" n="L05">二眼目ニ属スル諸物是ヲ内外二部ニ分ツ所謂外部ハ眼窠</ab>
+<ab xml:id="c030L06" type="column" n="L06">眼瞼及橋ヲ加フ又眉キリノル脉絡及ヒ一箇ノ液ヲ輸ルモノ</ab>
+<ab xml:id="c030L07" type="column" n="L07">又内部ニ属スルモノハ筋脉絡其間ノ脂肪及ヒ内部眼質ヲ</ab>
+<ab xml:id="c030L08" type="column" n="L08">ナスモノ是ハ諸膜諸液</ab>
+<pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/30"/>
+<ab xml:id="c031R01" type="label" n="R01">眉</ab>
+<ab xml:id="c031R02" type="column" n="R02">蒲眼「九」眉ハ其毛額ノ端及ヒ目ノ上ニ生ス此主用ハ塵</ab>
+<ab xml:id="c031R03" type="column" n="R03">埃ノ目ニ入ルヲ防ク<unclear>其</unclear>処ノ皮内ニキリール充ツ是ハ眉毛ヲ</ab>
+<ab xml:id="c031R04" type="column" n="R04">生スルカ為ニ又此毛ハ多ク生スル時ハ脱落ス瞼毛モ亦然</ab>
+<ab xml:id="c031R05" type="column" n="R05">リ是ハ新毛生スルヲ以テ旧毛脱スル</ab>
+<ab xml:id="c031L01" type="label" n="L01">眼瞼上胞下瞼其所附属者</ab>
+<ab xml:id="c031L02" type="column" n="L02">弓様軟骨　睫　瞼　匝筋　腺</ab>
+<ab xml:id="c031L03" type="column" n="L03">蒲眼「三」外部ノ諸物ニ於テ吾初ニ眼瞼ヲ説盖シ眼瞼ハ眼ニ</ab>
+<ab xml:id="c031L04" type="column" n="L04">物来レハ速ニ是ヲ防テ合閉ス又寝息スレハ人ニ於テハ目ヲ</ab>
+<ab xml:id="c031L05" type="column" n="L05">閉ツ但シ神精再ヒ真<unclear>寤</unclear>スレハ再ヒ瞼ヲ開キ是ニ由テ外象ノ</ab>
+<ab xml:id="c031L06" type="column" n="L06">諸物神識ニ通ス又瞼ヲ以テ不断眼目ヲ滋潤ス故ニ眼瞼掩</ab>
+<ab xml:id="c031L07" type="column" n="L07">ワサレハ外気ニ因テ眼目乾燥ス魚ハ眼瞼ナシ<unclear>其</unclear>故ハ不断水</ab>
+<ab xml:id="c031L08" type="column" n="L08">ニテ滋フカ故ナリ又蚤蝨類及ヒ<unclear>其</unclear>他無血ノ　生類ハ眼瞼ナキ</ab>
+<ab xml:id="c031L09" type="column" n="L09">ヲ以テ目甚タ乾ク故ニ甚タ硬シテ角ノ如シ又虫類ニ於テハ</ab>
+<ab xml:id="c031L10" type="column" n="L10">全ク眼形人ト異ナリ或ハ眼夥ク有モノアリ物ニ因テハ六<unclear>手</unclear>七</ab>
+<ab xml:id="c031L11" type="column" n="L11">チ有リ又物ニ因テ物身彼此ニ眼アルモノアリ即チ蜘蛛蝸</ab>
+<pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/31"/>
+<ab xml:id="c032R01" type="column" n="R01">ノ如シ斯ノ如キ類ハ自ラ潤スヿナシ盖シ両眼ニ六角ニシ針形</ab>
+<ab xml:id="c032R02" type="column" n="R02">ノ線有テ是カ羅紋膜ニ終リ而メ再ヒ脳神茎ニ行ク即チ眼ハ</ab>
+<ab xml:id="c032R03" type="column" n="R03">神茎線ノ聚會スルヲ以テナリ即チ物ヲ見レハ<unclear>其</unclear>物形気光及ヒ</ab>
+<ab xml:id="c032R04" type="column" n="R04">諸色カ是ヲ運動スルナリ</ab>
+<ab xml:id="c032R05" type="column" n="R05">「四」人及ヒ四足ノ獣類ニ於テハ目ニ上下二ノ眼瞼アリ然𪜈下</ab>
+<ab xml:id="c032R06" type="column" n="R06">瞼ハ運動スルヿ少シ何トナレハ下瞼ハ骨ニ固着ス故ニ上瞼ヲ</ab>
+<ab xml:id="c032R07" type="column" n="R07">以テ固ク合又但シ鳥ノ類ニ於テハ下瞼能運動ス</ab>
+<ab xml:id="c032R08" type="column" n="R08">「五」上瞼ニ二般ノ運動アリ即チ開合ナリ又二般ノ筋アリ</ab>
+<ab xml:id="c032R09" type="column" n="R09">一ツハ條直是ハ凡ソ視神茎ヨリ起ル而メ濶クメ甚タ薄キ</ab>
+<ab xml:id="c032R10" type="column" n="R10">筋根ヲ以テ上瞼ノ縁ニ根結ス此繊維ヲ以テ上瞼ヲ引キ上</ab>
+<ab xml:id="c032R11" type="column" n="R11">ルナリ</ab>
+<ab xml:id="c032L01" type="column" n="L01">「六」一ツハ輪様ノ筋是カ或ハ二筋アリ是ハ凡テ内眥ヨリ起</ab>
+<ab xml:id="c032L02" type="column" n="L02">リ而シテ下瞼ヲ輪囲シ而メ外眥ニ至リ再ヒ上瞼ニ迫上テ再</ab>
+<ab xml:id="c032L03" type="column" n="L03">ヒ輪囲シ又<unclear>其</unclear>初ニ至ル是ハ上瞼ヲ下方ニ引テ而シテ眼</ab>
+<ab xml:id="c032L04" type="column" n="L04">ヲ閉</ab>
+<ab xml:id="c032L05" type="column" n="L05">「七」前ニ云筋アリテ又別ニ肉様ノ膜アリテ甚タ薄シ是カ裏面</ab>
+<ab xml:id="c032L06" type="column" n="L06">ノ膜ニノ<unclear>凶</unclear>膜ヨリ来ル</ab>
+<ab xml:id="c032L07" type="column" n="L07">「八」眼瞼ノ縁ニ軟骨様ノ半月形ノモノアリ是ヨリ許多ノ</ab>
+<ab xml:id="c032L08" type="column" n="L08">毛生ス是ハ塵埃目ニ入ルヲ防ク此上瞼ノモノハ上ノ方ヘ曲</ab>
+<ab xml:id="c032L09" type="column" n="L09">リ下瞼ノモノハ下ノ方ヘ曲ル</ab>
+<ab xml:id="c032L10" type="column" n="L10">「十」眼腺ハ眼瞼ノ後ニアリ是ハ腺ノ細水脉ニ因テ津液</ab>
+<ab xml:id="c032L11" type="column" n="L11">ヲ眼汗出ス是ハ眼ヲ開ケハ眼瞼ノ裡面ニ有或此津液</ab>
+<pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/32"/>
+<ab xml:id="c033R01" type="column" n="R01">夥ク出ルキハ是カ内眥ヘ行而メ<unclear>其</unclear>空間鉢ノ如キモノニ</ab>
+<ab xml:id="c033R02" type="column" n="R02">落テ而メ二孔ニ因テ管ニ入リ而メ鼻ノ端ニ送リ而メ外</ab>
+<ab xml:id="c033R03" type="column" n="R03">出ス然レ𪜈人ニ於テハ此液多ク眼腺ヨリ出テ目ヨリ滴</ab>
+<ab xml:id="c033R04" type="column" n="R04">流スルヲ涙ト名ク</ab>
+<ab xml:id="c033R05" type="column" n="R05">「十二」又外ニ動静二血脉神茎アリ又二般ノ外行アリ何</ab>
+<ab xml:id="c033R06" type="column" n="R06">トナレハ此腺ヨリ<hi rend="small">此ハ内眥ノ腺ヲ指ス｜眥ノ篇ニアリ十一條ニ</hi>三ツ或ハ四ツノ水液</ab>
+<ab xml:id="c033R07" type="column" n="R07">アリ是カ眼瞼ノ裏面ニ口ヲ是ヨリ不断津液出テ目ヲ</ab>
+<ab xml:id="c033R08" type="column" n="R08">滋潤シ且ツ滴出ス尚又二ツノ他ノ脉アリテ目ノ内間</ab>
+<ab xml:id="c033R09" type="column" n="R09">ニアリ<unclear>其</unclear>水脉ヨリ溢出スル津液<unclear>老</unclear>スレハ是ニ受テ而メ</ab>
+<ab xml:id="c033R10" type="column" n="R10">此脉ヨリ鼻骨ニ行テ鼻中ニ接ス此脉ハ鼻骨ヲ破ルニ非</ab>
+<ab xml:id="c033R11" type="column" n="R11">レハ見易カラス</ab>
+<ab xml:id="c033L01" type="column" n="L01">「十三」又<unclear>其</unclear>他ノ眼瞼アリ此ハ外眥ヨリ起リ目背上瞼ノ</ab>
+<ab xml:id="c033L02" type="column" n="L02">下及ヒ種〻ノ細嚢ヲナメ種〻ノ処ニ分居ス<unclear>其</unclear>分細嚢</ab>
+<ab xml:id="c033L03" type="column" n="L03">ヨリ水脉アリテ眼瞼ニ上行ス而メ<unclear>其</unclear>液ヲ内眥涙点ニ</ab>
+<ab xml:id="c033L04" type="column" n="L04">輸ル是ニ因テ眼ヲ滋潤シ而メ眼ノ運動ヲ援ク此液ノ</ab>
+<ab xml:id="c033L05" type="column" n="L05">用終リテ内眥ノ涙道ニ随テ鼻中ニ輸ル凡ソ鳥類ニ於</ab>
+<ab xml:id="c033L06" type="column" n="L06">テハ此涙管大ニ〆深ク是カ口ヲ上顎内ニ開クナリ是</ab>
+<ab xml:id="c033L07" type="column" n="L07">ヲ以テ鼻ニ涕泣ヲ出ス又風中ニ行キハ涕泣出易シ何</ab>
+<ab xml:id="c033L08" type="column" n="L08">トナレハ気ノ酷厉ニ因テ眼ヲ牽引シ是ニ就テ多クノ</ab>
+<ab xml:id="c033L09" type="column" n="L09">涙ヲ為ス尚種〻ノ細少ナル腺ニ眼瞼ノ裏面ノ皮ニアリ</ab>
+<pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/33"/>
+<ab xml:id="c034L01" type="label" n="L01"><unclear>眦</unclear>内廉大眥外廉小<unclear>眦</unclear>其所附属者</ab>
+<ab xml:id="c034L02" type="column" n="L02">涙管　涙孔　涙點　涙<unclear>逑</unclear>　涙囊　涙<unclear>沸</unclear>　大<unclear>鉤滅</unclear>乙樹</ab>
+<ab xml:id="c034L03" type="column" n="L03">脂様黏　鼻管　下骨</ab>
+<ab xml:id="c034L04" type="column" n="L04">「蒲眼十二」眼ニ腺アリ是ハ恰モ二ツノ軟ラカナル小枕ノ</ab>
+<ab xml:id="c034L05" type="column" n="L05">間ニ置カ如シ是ハ内眥ニアリ</ab>
+<ab xml:id="c034L06" type="column" n="L06">「里内」涙囊ハ膜様ノ質ニノ鼻中裡分ノ被包ノ膜ニ連ル</ab>
+<ab xml:id="c034L07" type="column" n="L07">此ニ甚タ夥ク細小ノキリールヲ具シ内眥ノ眼瞼ノ両半<unclear>円</unclear></ab>
+<ab xml:id="c034L08" type="column" n="L08">形筋ノ筋根ノ下ニ在リ此涙囊ニ管アリテ<unclear>其</unclear>末鼻中ニ経</ab>
+<ab xml:id="c034L09" type="column" n="L09">「全」涙腺ハ上瞼ノ下眼球ノ上端ニ居ス其初メ外眥ニ在リテ</ab>
+<ab xml:id="c034L10" type="column" n="L10">内眥ニ至ル此<unclear>ヒ</unclear>種〻ノ皺襞アリテ此間ニ細絡有テ白糸ヲ引</ab>
+<ab xml:id="c034L11" type="column" n="L11">クカ如シ又此腺多ク津液ヲ分利ス則チ内眥ノ細腺ヨリ来ル</ab>
+<pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/34"/>
+<ab xml:id="c035R01" type="column" n="R01">「里内」下骨ハ「ヲスコシギユイス」ト名ク甚タ細ク透明ナル小骨<unclear>之</unclear></ab>
+<ab xml:id="c035R02" type="column" n="R02">此ヲ以テ内眥ヲ造成ス甚タ軟柔<unclear>之</unclear><unclear>其</unclear>側<unclear>百</unclear>ハ多ク凹洼ア</ab>
+<ab xml:id="c035R03" type="column" n="R03">リ涙囊ニ居ス此小骨滲造セハ此則津液ヲ涙囊ヨリ涙</ab>
+<ab xml:id="c035R04" type="column" n="R04">管ニ至リ鼻中ヘ泄出セサルカ為也何者此液ハ顴骨ノ</ab>
+<ab xml:id="c035R05" type="column" n="R05">裏面ヨリ内眥ニ就キ涙管及鼻管ニ通リ鼻　泄出スル</ab>
+<ab xml:id="c035R06" type="column" n="R06">カ故也</ab>
+<ab xml:id="c035R07" type="column" n="R07">「里註」涙点ハ眼瞼ノ縁端ノ二小管ニノ内眥ニ在リ此ヲ</ab>
+<ab xml:id="c035R08" type="column" n="R08"><unclear>ビ</unclear>ユンクタ　ラク<unclear>レサ</unclear>マリアト名ク</ab>
+<ab xml:id="c035R09" type="label" n="R09">勃乙斯終リ</ab>
+<pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300054655/canvas/35"/></div></body></text></TEI>

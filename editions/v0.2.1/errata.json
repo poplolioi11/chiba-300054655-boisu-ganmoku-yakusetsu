@@ -1,0 +1,52 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25651227",
+  "concept_doi": "10.5281/zenodo.25651185",
+  "base_archive_sha256": "aa64ed8e95601fb35107185f16745a61032bb440e5251241486f9c9fb89ed240",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 13,
+      "unit": "013R04",
+      "start": 9,
+      "end": 10,
+      "before": "テ",
+      "after": "デ",
+      "decision": "採用",
+      "reason": "右側明見分開的兩個短點。",
+      "source_image_sha256": "eeb74a7b686da9031a7cfeacdb3608c4da6bdf10f7ead025f8219d49ed06221f",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054655/v4/CBUL/CBUL-10255/CBUL-10255-00012.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3696,
+        1157,
+        3757,
+        1279
+      ],
+      "bbox_image_sha256": "eeb74a7b686da9031a7cfeacdb3608c4da6bdf10f7ead025f8219d49ed06221f"
+    },
+    {
+      "id": "C002",
+      "frame": 23,
+      "unit": "023L04",
+      "start": 34,
+      "end": 35,
+      "before": "ユ",
+      "after": "コ",
+      "decision": "採用",
+      "reason": "ビ下短上橫向下折，與下部ル旁的フ不同。",
+      "source_image_sha256": "9a1f83f6975d90218c87c1c80c1695c8178ba3a819888f8d673c75fcc2d7b2d6",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054655/v4/CBUL/CBUL-10255/CBUL-10255-00022.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1649,
+        2496,
+        1732,
+        2737
+      ],
+      "bbox_image_sha256": "9a1f83f6975d90218c87c1c80c1695c8178ba3a819888f8d673c75fcc2d7b2d6"
+    }
+  ]
+}
